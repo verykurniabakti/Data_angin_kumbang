@@ -1,0 +1,46 @@
+\documentclass[a4paper,landscape]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows.meta, positioning}
+
+\tikzset{
+	roadmapbox/.style={
+		rectangle,
+		draw=blue!60,
+		fill=blue!10,
+		rounded corners,
+		minimum width=3cm,
+		minimum height=1.8cm,
+		text centered,
+		align=center,
+		font=\small
+	},
+	roadmaparrow/.style={
+		thick,
+		->,
+		>=Stealth
+	}
+}
+
+\begin{document}
+	
+	\begin{center}
+		\begin{tikzpicture}[node distance=0.5cm and 0.5cm]
+			
+			% Nodes
+			\node (tahun2025) [roadmapbox] {2025\\Klasifikasi \\data cuaca\\untuk kejadian \\angin kumbang};
+			\node (tahun2026) [roadmapbox, right=of tahun2025] {2026\\Klasifikasi data cuaca\\dengan algoritma \\efisien untuk \\perangkat terbatas};
+			\node (tahun2027) [roadmapbox, right=of tahun2026] {2027\\Deteksi realtime\\ dari API BMKG\\dengan metode klasifikasi \\teroptimalisasi};
+			\node (tahun2028) [roadmapbox, right=of tahun2027] {2028\\Embedded system\\dengan penggunaan \\multi sensor};
+			\node (tahun2029) [roadmapbox, right=of tahun2028] {2029\\Sistem terintegrasi\\dengan antarmuka \\aplikasi Android};
+			
+			% Arrows
+			\draw [roadmaparrow] (tahun2025) -- (tahun2026);
+			\draw [roadmaparrow] (tahun2026) -- (tahun2027);
+			\draw [roadmaparrow] (tahun2027) -- (tahun2028);
+			\draw [roadmaparrow] (tahun2028) -- (tahun2029);
+			
+		\end{tikzpicture}
+	\end{center}
+	
+\end{document}

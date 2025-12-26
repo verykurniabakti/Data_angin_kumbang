@@ -1,0 +1,43 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage[table]{xcolor}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+% Definisi warna
+\definecolor{lightgray}{RGB}{230,230,230}
+\definecolor{lightblue}{RGB}{220,235,255}
+\definecolor{lightgreen}{RGB}{220,255,220}
+\definecolor{lightorange}{RGB}{255,200,220}
+
+\begin{document}
+	
+	\begin{center}
+		\renewcommand{\arraystretch}{1.5}
+		\rowcolors{2}{white}{lightgray}
+		\begin{longtable}{|>{\columncolor{lightblue}\bfseries}p{4cm}|p{11cm}|}
+			\hline
+			\textbf{Kategori Manfaat} & \textbf{Deskripsi} \\
+			\hline
+			\endfirsthead
+			\hline
+			\textbf{Kategori Manfaat} & \textbf{Deskripsi} \\
+			\hline
+			\endhead
+			
+			\rowcolor{lightblue}
+			Manfaat Akademik & Penelitian ini memperkaya ilmu klimatologi lokal dan penerapan metode klasifikasi berbasis machine learning, khususnya Support Vector Machine (SVM), untuk fenomena atmosfer yang belum banyak dikaji secara sistematis. Pendekatan ini membuka peluang eksplorasi algoritmik dalam konteks meteorologi tropis dan dapat menyajikan rekomendasi riset tingkat lanjut bagi penelitian selanjutnya. \\
+			
+			\rowcolor{lightorange}
+			Manfaat Praktis & Studi ini menawarkan pendekatan berbasis data yang dapat dimanfaatkan oleh lembaga meteorologi dan institusi akademik untuk mendeteksi dan memantau angin kumbang secara lebih kuantitatif dan terstruktur. analisa data BMKG berpotensi meningkatkan akurasi dan kecepatan respon terhadap peristiwa atmosfer ekstrem. \\
+			
+			\rowcolor{lightgreen}
+			Manfaat Sosial  & Penelitian ini mendukung peningkatan kesadaran masyarakat terhadap dampak angin kumbang dan membantu perencanaan mitigasi di sektor pertanian, perikanan, dan transportasi, khususnya di wilayah pesisir utara Jawa Barat dan Jawa Tengah. Pendekatan ilmiah yang kontekstual ini diharapkan menjadi dasar pengambilan keputusan berbasis bukti. \\
+			
+			\hline
+		\end{longtable}
+	\end{center}
+	
+\end{document}

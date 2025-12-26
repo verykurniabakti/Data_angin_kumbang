@@ -1,0 +1,38 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning}
+
+% Gaya visual
+\tikzstyle{tahap} = [rectangle, rounded corners, minimum width=5cm, minimum height=1.5cm, text centered, draw=black, fill=blue!10]
+\tikzstyle{analisis} = [rectangle, rounded corners, minimum width=5cm, minimum height=1.5cm, text centered, draw=black, fill=green!20]
+\tikzstyle{output} = [rectangle, rounded corners, minimum width=5cm, minimum height=1.5cm, text centered, draw=black, fill=orange!20]
+\tikzstyle{panah} = [thick,->,>=stealth]
+
+\begin{document}
+	
+	\begin{center}
+		\begin{tikzpicture}[node distance=0.5cm]
+			
+			% Tahapan prosedur
+			\node (identifikasi) [tahap] {\shortstack{Identifikasi Masalah\\ dan Tujuan Penelitian}};
+			\node (literatur) [tahap, below=of identifikasi] {\shortstack{Studi Literatur\\ dan Penentuan Variabel}};
+			\node (pengumpulan) [tahap, below=of literatur] {\shortstack{Pengumpulan Data Cuaca\\ BMKG}};
+			\node (pra) [tahap, below=of pengumpulan] {\shortstack{Pra-pemrosesan Data:\\ Pembersihan, Sinkronisasi, Normalisasi}};
+			\node (analisis) [analisis, below=of pra] {\shortstack{Analisis dan Klasifikasi:\\ Algoritma SVM}};
+			\node (validasi) [analisis, below=of analisis] {\shortstack{Validasi Model:\\ Akurasi, F1-Score}};
+			\node (interpretasi) [output, below=of validasi] {\shortstack{Interpretasi Hasil\\ dan Visualisasi}};
+			\node (rekomendasi) [output, below=of interpretasi] {\shortstack{Rekomendasi untuk\\ Adaptasi dan Peringatan Dini}};
+			
+			% Panah alur
+			\draw [panah] (identifikasi) -- (literatur);
+			\draw [panah] (literatur) -- (pengumpulan);
+			\draw [panah] (pengumpulan) -- (pra);
+			\draw [panah] (pra) -- (analisis);
+			\draw [panah] (analisis) -- (validasi);
+			\draw [panah] (validasi) -- (interpretasi);
+			\draw [panah] (interpretasi) -- (rekomendasi);
+			
+		\end{tikzpicture}
+	\end{center}
+	
+\end{document}

@@ -1,0 +1,55 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage[table]{xcolor}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+% Warna khusus
+\definecolor{lightblue}{RGB}{220,230,241}
+\definecolor{lightred}{RGB}{255,220,220}
+\definecolor{lightgreen}{RGB}{220,255,220}
+\definecolor{headergray}{RGB}{200,200,200}
+
+\begin{document}
+	
+	\begin{center}
+		\renewcommand{\arraystretch}{1.5}
+		\rowcolors{2}{white}{lightblue}
+		\begin{longtable}{|>{\columncolor{headergray}\bfseries}p{3.8cm}|p{7.2cm}|p{4.5cm}|}
+			\hline
+			Tahapan & Deskripsi & Referensi / Catatan \\
+			\hline
+			\endfirsthead
+			\hline
+			Tahapan & Deskripsi & Referensi / Catatan \\
+			\hline
+			\endhead
+			
+			\rowcolor{lightblue}
+			Studi Internasional 1 & Machine Learning untuk deteksi angin fohn & Boniface et al. (2022), studi di Swiss \\
+			
+			\rowcolor{lightblue}
+			Studi Internasional 2 & Analisis AWS dan dampak fohn terhadap polusi udara & J. Li et al., studi di Beijing \\
+			
+			\rowcolor{lightred}
+			Gap 1 & Belum ada adaptasi pendekatan ML untuk angin tropis seperti angin kumbang & Relevan untuk wilayah tropis seperti Indonesia \\
+			
+			\rowcolor{lightred}
+			Gap 2 & Belum ada integrasi data klasifikasi BMKG lokal & Potensi integrasi data BMKG \\
+			
+			\rowcolor{lightred}
+			Gap 3 & Algoritma ML yang digunakan belum disesuaikan dengan karakteristik meteorologi tropis & Perlu tuning dan validasi lokal \\
+			
+			\rowcolor{lightred}
+			Gap 4 & Dampak angin kumbang terhadap pertanian belum terkuantifikasi secara data-driven & Penting untuk adaptasi pertanian bawang merah di Brebes \\
+			
+			\rowcolor{lightgreen}
+			Urgensi Lokal & Deteksi dini angin kumbang untuk mendukung sistem peringatan dini dan strategi adaptasi & Konteks lokal: Brebes, pertanian hortikultura, ketahanan pangan dengan perangkat edge AI \\
+			
+			\hline
+		\end{longtable}
+	\end{center}
+	
+\end{document}
